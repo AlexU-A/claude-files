@@ -1,0 +1,179 @@
+{
+  "project": "Saunders/Wu Authorship Attribution",
+  "created": "2026-01-19",
+  "total_documents": 21,
+  
+  "saunders_solo": [
+    {
+      "id": "S1",
+      "title": "Testimony In Support of H-7941 Regarding Interest and Usury (Rhode Island)",
+      "date": "2024-03-25",
+      "type": "state_testimony",
+      "url": "https://www.nclc.org/wp-content/uploads/2024/03/RI-H-7941-opt-out-support-testimony-NCLC.pdf"
+    },
+    {
+      "id": "S2",
+      "title": "Testimony on Rent-A-Bank Schemes (House Financial Services)",
+      "date": "2020-02-05",
+      "type": "congressional_testimony",
+      "url": "https://www.nclc.org/wp-content/uploads/2022/08/Lauren-Saunders-Testimony-on-rent-a-bank-hearing-REVISED-2-5-20-1-1.pdf"
+    },
+    {
+      "id": "S3",
+      "title": "Testimony on BNPL and Fintech Cash Flow Products (Task Force on Financial Technology)",
+      "date": "2021-11-02",
+      "type": "congressional_testimony",
+      "url": "https://www.nclc.org/wp-content/uploads/2022/10/Fintech-task-force-liquidity-testimony-Lauren-Saunders-2021-11-2-FINAL.pdf"
+    },
+    {
+      "id": "S4",
+      "title": "Testimony In Support of DC PALs Act (Bill 25-609)",
+      "date": "2024-03-13",
+      "type": "local_testimony",
+      "url": "https://www.nclc.org/wp-content/uploads/2024/03/DC-PALs-Act-testimony-NCLC.pdf"
+    },
+    {
+      "id": "S5",
+      "title": "Payday Lender Prepaid Cards Report",
+      "date": "2015-07-21",
+      "type": "report",
+      "url": "https://www.nclc.org/wp-content/uploads/2022/09/Report_PaydayLendersPrepaid71515.pdf"
+    },
+    {
+      "id": "S6",
+      "title": "Rating State Government Payroll Cards",
+      "date": "2015-11-05",
+      "type": "report",
+      "url": "https://www.nclc.org/resources/rating-state-government-payroll-cards/",
+      "note": "May need to find direct PDF link"
+    },
+    {
+      "id": "S7",
+      "title": "Misaligned Incentives: Why High-Rate Installment Lenders Want Borrowers Who Will Default",
+      "date": "2016-07-21",
+      "type": "report",
+      "authors": ["Lauren Saunders", "Margot Saunders"],
+      "url": "https://www.nclc.org/issues/misaligned-incentives.html",
+      "note": "Co-authored with Margot Saunders (not Chi Chi Wu)"
+    }
+  ],
+  
+  "wu_solo": [
+    {
+      "id": "W1",
+      "title": "Automated Injustice: How a Mechanized Dispute System Frustrates Consumers",
+      "date": "2009-01-14",
+      "type": "report",
+      "url": "https://www.nclc.org/resources/automated-injustice-how-a-mechanized-dispute-system-frustrates-consumers-seeking-to-fix-errors-in-their-credit-reports/"
+    },
+    {
+      "id": "W2",
+      "title": "Automated Injustice Redux (10-year follow-up)",
+      "date": "2019-02-01",
+      "type": "report",
+      "authors": ["Chi Chi Wu", "Michael Best", "Sarah Bolling Mancini"],
+      "url": "https://www.nclc.org/resources/automated-injustice-redux-ten-years-after-a-key-report-consumers-are-still-frustrated-trying-to-fix-credit-reporting-errors/"
+    },
+    {
+      "id": "W3",
+      "title": "Digital Denials: Tenant Screening Report",
+      "date": "2023-09-26",
+      "type": "report",
+      "authors": ["Chi Chi Wu", "Ariel Nelson", "April Kuehnhoff", "Steve Sharpe", "Nicole Cabañez", "Caroline Cohn"],
+      "url": "https://www.nclc.org/resources/digital-denials-how-abuse-bias-and-lack-of-transparency-in-tenant-screening-harm-renters/"
+    },
+    {
+      "id": "W4",
+      "title": "Testimony: Who's Keeping Score? (House Financial Services)",
+      "date": "2019-02-26",
+      "type": "congressional_testimony",
+      "url": "https://www.nclc.org/resources/whos-keeping-score-holding-credit-bureaus-accountable-and-repairing-a-broken-system/"
+    },
+    {
+      "id": "W5",
+      "title": "Testimony: Examining the Uses of Consumer Credit Data",
+      "date": "2012-09-13",
+      "type": "congressional_testimony",
+      "url": "https://www.nclc.org/resources/examining-the-uses-of-consumer-credit-data/"
+    },
+    {
+      "id": "W6",
+      "title": "Testimony: Making Sense of Consumer Credit Reports (Senate Banking)",
+      "date": "2012-12-19",
+      "type": "congressional_testimony",
+      "authors": ["Chi Chi Wu", "Persis Yu"],
+      "url": "https://www.nclc.org/resources/making-sense-of-consumer-credit-reports/"
+    },
+    {
+      "id": "W7",
+      "title": "Testimony: An Overview of the Credit Reporting System",
+      "date": "2014-09-10",
+      "type": "congressional_testimony",
+      "url": "https://www.nclc.org/resources/chi-chi-wus-testimony-regarding-an-overview-of-the-credit-reporting-system/"
+    },
+    {
+      "id": "W8",
+      "title": "Statement: Employer Use of Credit History as Screening Tool (EEOC)",
+      "date": "2010-10-20",
+      "type": "eeoc_testimony",
+      "url": "https://www.eeoc.gov/meetings/meeting-october-20-2010-employer-use-credit-history-screening-tool/wu,%20esq."
+    },
+    {
+      "id": "W9",
+      "title": "Testimony: Excluding Medical Debt from Consumer Reports (Colorado HB23-1126)",
+      "date": "2023-02-22",
+      "type": "state_testimony",
+      "url": "https://www.nclc.org/resources/chi-chi-wus-testimony-in-support-of-excluding-medical-debt-information-from-consumer-reports-colorado/"
+    }
+  ],
+  
+  "joint_works": [
+    {
+      "id": "J1",
+      "title": "Paper Statements: An Important Consumer Protection",
+      "date": "2016-03-01",
+      "type": "report",
+      "authors": ["Chi Chi Wu", "Lauren Saunders"],
+      "url": "https://www.nclc.org/resources/paper-statements-an-important-consumer-protection/"
+    },
+    {
+      "id": "J2",
+      "title": "Comments on Credit CARD Act Implementation (Federal Reserve, Docket R-1370)",
+      "date": "2009-11-20",
+      "type": "regulatory_comment",
+      "authors": ["Chi Chi Wu", "Lauren Saunders", "Todd Blodgett"],
+      "url": "https://www.nclc.org/wp-content/uploads/2022/09/card-regulationsto-fed1109.pdf"
+    },
+    {
+      "id": "J3",
+      "title": "Comments to CFPB 2023 Credit Card Market RFI",
+      "date": "2023-09",
+      "type": "regulatory_comment",
+      "authors": ["Chi Chi Wu", "April Kuehnhoff", "Lauren Saunders"],
+      "url": "https://www.nclc.org/wp-content/uploads/2023/09/Appx-A-NCLC-CFA-Comments-to-CFPB-RFI-for-2023-CARD-Act-study-w-attachments.pdf"
+    },
+    {
+      "id": "J4",
+      "title": "Comments on CFPB Buy Now Pay Later Interpretive Rule",
+      "date": "2024-08",
+      "type": "regulatory_comment",
+      "authors": ["Lauren Saunders", "Jennifer Chien", "Chi Chi Wu"],
+      "url": "https://www.nclc.org/wp-content/uploads/2024/08/BNPL-interpretive-rule-long-NCLC-CR-comments-2024-FINAL.pdf"
+    },
+    {
+      "id": "J5",
+      "title": "Testimony: Preserving Consumer Access to Personal Financial Data (House Financial Services)",
+      "date": "2021-09-21",
+      "type": "congressional_testimony",
+      "authors": ["Chi Chi Wu (primary)", "Lauren Saunders (editorial)"],
+      "url": "https://www.congress.gov/117/meeting/house/114061/witnesses/HHRG-117-BA00-Wstate-WuC-20210921.pdf",
+      "note": "Wu primary author, Saunders editorial review - useful for testing attribution"
+    }
+  ],
+  
+  "notes": {
+    "naming_correction": "Research originally searched for 'Laurent Saunders' but correct name is 'Lauren Saunders'",
+    "some_urls_are_landing_pages": "Some URLs point to NCLC resource pages rather than direct PDFs - may need to extract PDF links",
+    "word_count_verification_needed": "Must verify total word counts meet 2,500+ minimum per author after extraction"
+  }
+}
